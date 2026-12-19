@@ -18,9 +18,9 @@
 | Project | What it shows |
 | --- | --- |
 | [Multimodal retail chatbot](https://github.com/Pranav28041999/Multimodal_chatbot_Retail_Chatbot) | Image, text and voice product search with ResNet, CLIP, DistilBERT and Whisper, plus a Streamlit app. 90% category and intent accuracy. |
-| [Chatbot analytics & optimization](https://github.com/Pranav28041999/Chatbot-Analytics-and-Optimization) | Measuring chatbot quality with KPIs, linked to my MSc dissertation. |
-| [NLP emotion classification](https://github.com/Pranav28041999/NLP-assignment-Pranav-Kumar-Amarnath-Q1107702) | Classical TF-IDF pipeline vs. fine-tuned DistilBERT, plus Word2Vec experiments. |
-| [Credit card fraud detection](https://github.com/Pranav28041999/Q1107702-Credit-Card-Fraud-Detection-using-Machine-Learning) | Imbalanced classification with SMOTE, comparing logistic regression, random forest and XGBoost. |
+| [Chatbot analytics & optimization](https://github.com/Pranav28041999/Chatbot-Analytics-and-Optimization) | A KPI framework for chatbots: intent accuracy, response time, completion funnel and A/B testing. |
+| [NLP emotion classification](https://github.com/Pranav28041999/NLP-assignment-Pranav-Kumar-Amarnath-Q1107702) | Naive Bayes baseline vs. fine-tuned DistilBERT (92.6% accuracy), plus review sentiment and Word2Vec. |
+| [Credit card fraud detection](https://github.com/Pranav28041999/Q1107702-Credit-Card-Fraud-Detection-using-Machine-Learning) | Imbalanced classification on 284k transactions with SMOTE, comparing logistic regression, random forest and XGBoost. |
 
 ### Contact
 
