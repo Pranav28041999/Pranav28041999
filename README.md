@@ -17,6 +17,7 @@
 
 | Project | What it shows |
 | --- | --- |
+| [AI invoice data extraction](https://github.com/Pranav28041999/ai-invoice-extraction) | An n8n workflow with a local LLM that reads German and English invoice PDFs and extracts vendor, dates and amounts, with grounding and arithmetic checks. 95% of fields correct on 210 invoices, 95% on layouts it had never seen (vs. 7% for regex rules), and only 2% of errors left unflagged. |
 | [AI support ticket triage](https://github.com/Pranav28041999/ai-support-ticket-triage) | An n8n workflow with a local LLM (Llama 3.2 via Ollama) that classifies support tickets, scores urgency and drafts replies. 78.6% accuracy on 220 labelled tickets with none left unclassified, vs. 26% unclassified for keyword rules. |
 | [Multimodal retail chatbot](https://github.com/Pranav28041999/Multimodal_chatbot_Retail_Chatbot) | Image, text and voice product search with ResNet, CLIP, DistilBERT and Whisper, plus a Streamlit app. 90% category and intent accuracy. |
 | [Chatbot analytics & optimization](https://github.com/Pranav28041999/Chatbot-Analytics-and-Optimization) | A KPI framework for chatbots: intent accuracy, response time, completion funnel and A/B testing. |
