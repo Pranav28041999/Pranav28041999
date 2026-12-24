@@ -10,13 +10,14 @@
 
 ### Tools I use
 
-**AI & ML:** Python · PyTorch · Hugging Face Transformers · scikit-learn · NLP · Rasa · LLMs
+**AI & ML:** Python · PyTorch · Hugging Face Transformers · scikit-learn · NLP · Rasa · LLMs · Ollama
 **Automation & data:** n8n · SQL · Pandas · Power BI · Alteryx · Excel/VBA · Tableau
 
 ### Featured projects
 
 | Project | What it shows |
 | --- | --- |
+| [AI support ticket triage](https://github.com/Pranav28041999/ai-support-ticket-triage) | An n8n workflow with a local LLM (Llama 3.2 via Ollama) that classifies support tickets, scores urgency and drafts replies. 78.6% accuracy on 220 labelled tickets with none left unclassified, vs. 26% unclassified for keyword rules. |
 | [Multimodal retail chatbot](https://github.com/Pranav28041999/Multimodal_chatbot_Retail_Chatbot) | Image, text and voice product search with ResNet, CLIP, DistilBERT and Whisper, plus a Streamlit app. 90% category and intent accuracy. |
 | [Chatbot analytics & optimization](https://github.com/Pranav28041999/Chatbot-Analytics-and-Optimization) | A KPI framework for chatbots: intent accuracy, response time, completion funnel and A/B testing. |
 | [NLP emotion classification](https://github.com/Pranav28041999/NLP-assignment-Pranav-Kumar-Amarnath-Q1107702) | Naive Bayes baseline vs. fine-tuned DistilBERT (92.6% accuracy), plus review sentiment and Word2Vec. |
